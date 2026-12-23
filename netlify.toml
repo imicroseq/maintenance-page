@@ -1,0 +1,8 @@
+# Netlify serves the pre-built export in this repository as is. The only build step applies the banners
+# from the site's environment variables (see README.md, "Banners").
+[build]
+  command = "node set-banners.mjs"
+  publish = "."
+
+[build.environment]
+  NODE_VERSION = "26"
